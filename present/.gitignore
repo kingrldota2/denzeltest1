@@ -1,0 +1,13 @@
+# Dependencies
+/node_modules
+
+# Vite
+/dist
+.vite/
+
+# IDE
+.idea/
+.vscode/
+
+# System
+.DS_Store
